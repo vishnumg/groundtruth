@@ -10,6 +10,8 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run th
 uv run python checker.py examples/policy.txt examples/mixed.txt
 ```
 
+The mixed example splits one five-sentence answer into five checks. It retrieves a different section of the 13-section retail policy for each sentence.
+
 Replace the two paths with your own UTF-8 text files. Separate policy paragraphs with blank lines. The first run installs the Python dependencies and downloads the roughly 1.4 GB MiniCheck checkpoint. Inference runs on CPU. After the first successful run, you can run offline from the caches.
 
 ```sh
@@ -22,7 +24,13 @@ HF_HUB_OFFLINE=1 uv run --offline python checker.py examples/policy.txt examples
 uv run python -m unittest -v
 ```
 
-One test runs the real model on three original examples. The supported answer states the 30-day return rule, the unsupported answer promises a refund to a different card, and the mixed answer contains both sentences.
+The test runs the real model on three original answers against two fictional policies of more than 1,100 words each. It checks the verdict and the retrieved passage for every sentence in answer order.
+
+| Answer | Policy | Expected verdicts in order |
+|---|---|---|
+| [Supported](examples/supported.txt) | [Retail](examples/policy.txt) | Supported, supported, supported |
+| [Unsupported](examples/unsupported.txt) | [Studio membership](examples/membership-policy.txt) | Unsupported, unsupported, unsupported |
+| [Mixed](examples/mixed.txt) | [Retail](examples/policy.txt) | Supported, unsupported, supported, unsupported, supported |
 
 ## How it works
 

@@ -1,3 +1,38 @@
-Customers can request a return for an unopened product within 30 days of delivery.
+Order changes
+Customers can change a delivery address while an order is marked Processing. Use the order history page to submit a corrected address and check that the revised details appear on the order. Once the warehouse has packed an order, support cannot change the address or add products to the shipment. An address update applies to the selected order only. It does not update the address saved in the customer's account for future orders. If the customer placed several orders, check the order number before making a change.
 
-Refunds go only to the payment method used for the purchase. Support cannot send refunds to a different card.
+Standard shipping
+Standard domestic shipping is free when the merchandise subtotal is at least $75 after discounts. Taxes and shipping charges do not count toward the subtotal. The offer does not apply to express delivery or orders shipped outside the country. Customers see the shipping charge and an estimated delivery range before paying. The range starts when the carrier accepts the parcel. If a single order ships from multiple warehouses, customers receive a tracking number for each parcel. The checkout shipping charge covers those separate parcels.
+
+Delivery problems
+A tracking scan may appear before the parcel reaches the building's reception desk or parcel locker. Customers should check the delivery location on the tracking page and ask anyone who normally accepts parcels for the address. If a shipment marked Delivered cannot be found, wait 48 hours after that scan before contacting support. The customer should share the order number and confirm the address shown on the shipment. Support can ask the carrier to investigate. The carrier may need additional time to speak with the driver.
+
+Returns for unopened products
+Customers can request a return for an unopened product within 30 days of delivery. The product must be unused and in its original packaging, including any accessories listed on the order. The request date is the date the customer submits the completed online return form. Keep the product until the store sends return instructions. A return authorization identifies the product and the warehouse that will inspect it. Purchases marked final sale follow the final-sale section of this policy. An authorization for one order does not cover products from another order.
+
+Exchanges
+The store can exchange an eligible product for another size while the requested size is in stock. Customers need the order number or a receipt. Submit one exchange request per product so the warehouse can scan each parcel against its own request. Color changes are processed as a new purchase after the original product is accepted back. The store can show current stock during an exchange request. Stock can change before the warehouse inspects the incoming parcel, so support cannot hold the replacement based on a request alone.
+
+Items damaged on arrival
+Customers have seven calendar days after delivery to report arrival damage. Include the order number, a photograph of the damaged product, and a photograph of the outer packaging. Keep the packaging until support confirms whether the carrier needs to inspect it. If the damage prevents safe handling, wait for instructions before sending the product anywhere. Support reviews the photographs and order details before deciding on a replacement or a refund. The customer will receive the decision and any packing instructions by email. Keep the damaged product available until the review finishes.
+
+Refund destinations
+Refunds go only to the payment method used for the purchase. Support cannot send a refund to a different card. If a bank has replaced the original card, the customer should contact that bank for help locating the credit. For purchases made with several payment methods, each portion goes back to its original method. After the warehouse approves a refund, the store issues it within five business days. The issuing bank controls when the credit appears on the customer's statement. Support can provide the store's refund confirmation number on request.
+
+Purchased gift cards
+Purchased digital gift cards do not expire. Customers can check the remaining balance using the gift card number on the balance page. A small balance stays available for a later purchase. The gift card email should be kept private because the number can be redeemed by anyone who has it. If the recipient cannot find the email, the purchaser can ask support to resend it to the original recipient address. Support asks the purchaser to provide the gift card order number and confirm the original delivery address for the email.
+
+Promotional account credits
+A promotional account credit belongs to the account that received the offer. Check the promotion email for the expiration date and eligible products. A promotion can limit the number of products purchased or require a minimum merchandise subtotal after other discounts. Account credits are applied at checkout before the customer selects a payment method. Unused promotional credits cannot be converted to cash. Some offers apply automatically when the basket qualifies, and customers may need to enter a code for other offers. Review the final total before placing the order.
+
+Final-sale products
+The product page and order confirmation identify merchandise marked final sale. Customers cannot return an undamaged final-sale product because they changed their mind, even if it remains unopened. If a final-sale product arrived damaged, submit a damage report under the arrival damage section. Support can authorize a remedy after reviewing the customer's evidence. Any separate conditions on a clearance advertisement apply only to items named in that advertisement. Contact support with the order number if the product page and receipt appear to disagree about the final-sale designation.
+
+Return labels
+A prepaid label for a change-of-mind return costs $6. The store deducts the label charge from the refund after the return is approved. The return email includes a printable copy of the label and identifies the carrier that accepts it. Use one label for the parcel named in that email. Attaching several labels to the same box can delay delivery. Cover old shipping labels and keep the carrier receipt until the warehouse confirms arrival. Support can look up the current label when a customer provides their return authorization number.
+
+Product warranty
+The warranty covers manufacturing defects for one year from purchase. It excludes accidental damage, unauthorized repairs, and normal wear. Start a warranty request with proof of purchase and a description of the defect. Include a photograph or the serial number if support asks for it. Support will explain how to send the product for inspection and which accessories to include. Keep a copy of the service confirmation with the original receipt. The inspection determines the appropriate remedy under the warranty. The store returns accessories sent in with the product when the inspection is complete.
+
+Pickup orders
+Customers receive a pickup email once the warehouse has moved the order to the collection desk. Wait for that email before traveling to the store. Bring the order number and a photo ID. A customer can designate someone else to collect the order by updating the pickup contact before arrival. The collection desk will confirm the contact's name before releasing the parcel. If an order contains products from several locations, the store may send more than one pickup email. Each email identifies the products ready at that location.
