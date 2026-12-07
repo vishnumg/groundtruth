@@ -39,3 +39,10 @@ class CheckerTest(unittest.TestCase):
                     [(verdict, passages[heading]) for verdict, heading in expected],
                 )
                 self.assertEqual(" ".join(result.sentence for result in results), answer)
+
+    def test_overlong_passage_is_unverified(self):
+        sentence = "Standard shipping is free for members."
+        result, = check((sentence + " ") * 120, sentence)
+        self.assertEqual(result.verdict, "unsupported")
+        self.assertIsNone(result.passage)
+        self.assertEqual(result.reason, "Passage and claim exceed 512 tokens.")

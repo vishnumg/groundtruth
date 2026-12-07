@@ -12,7 +12,7 @@ uv run python checker.py examples/policy.txt examples/mixed.txt
 
 The mixed example splits one five-sentence answer into five checks. It retrieves a different section of the 13-section retail policy for each sentence.
 
-Replace the two paths with your own UTF-8 text files. Separate policy paragraphs with blank lines. The first run installs the Python dependencies and downloads the roughly 1.4 GB MiniCheck checkpoint. Inference runs on CPU. After the first successful run, you can run offline from the caches.
+Replace the two paths with your own UTF-8 text files. Separate policy paragraphs with blank lines. The first run installs the Python dependencies and downloads the roughly 1.4 GB MiniCheck checkpoint and the NLTK sentence tokenizer data. Model weights use the Hugging Face cache. Tokenizer data uses `~/.groundtruth-nltk` by default and respects `NLTK_DATA`. Inference runs on CPU. After the first successful run, you can run offline from the caches.
 
 ```sh
 HF_HUB_OFFLINE=1 uv run --offline python checker.py examples/policy.txt examples/mixed.txt
@@ -24,7 +24,7 @@ HF_HUB_OFFLINE=1 uv run --offline python checker.py examples/policy.txt examples
 uv run python -m unittest -v
 ```
 
-The test runs the real model on three original answers against two fictional policies of more than 1,100 words each. It checks the verdict and the retrieved passage for every sentence in answer order.
+The example test runs the real model on three original answers against two fictional policies of more than 1,100 words each. It checks the verdict and the retrieved passage for every sentence in answer order. A second test checks that a passage exceeding the model’s token limit yields an unverified verdict.
 
 | Answer | Policy | Expected verdicts in order |
 |---|---|---|
@@ -34,7 +34,7 @@ The test runs the real model on three original answers against two fictional pol
 
 ## How it works
 
-SQLite FTS5 finds the best matching policy paragraph for each sentence. MiniCheck RoBERTa-Large scores the passage and sentence together. A support score of at least 0.5 yields `supported`. The `unsupported` verdict means the checker could not verify the sentence from the evidence it checked. When a passage was scored, the output shows it verbatim. [MiniCheck checkpoint](https://huggingface.co/lytang/MiniCheck-RoBERTa-Large)
+SQLite FTS5 finds the best matching policy paragraph for each sentence. The official MiniCheck library scores the retrieved text with RoBERTa-Large and returns the excerpt it used. A support score of at least 0.5 yields `supported`. The `unsupported` verdict means the checker could not verify the sentence from the evidence it checked. [MiniCheck library](https://github.com/Liyan06/MiniCheck)
 
 ## What I’d change
 
